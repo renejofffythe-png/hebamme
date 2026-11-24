@@ -19,6 +19,9 @@ import frTag7 from '../data/fr-unite1-tag7.json';
 import fr2Tag1 from '../data/fr-unite2-tag1.json';
 import fr2Tag2 from '../data/fr-unite2-tag2.json';
 import fr2Tag3 from '../data/fr-unite2-tag3.json';
+import fr2Tag4 from '../data/fr-unite2-tag4.json';
+import fr2Tag5 from '../data/fr-unite2-tag5.json';
+import fr2Tag6 from '../data/fr-unite2-tag6.json';
 import papaTag1 from '../data/papas-vokabeln-tag1.json';
 import papaTag2 from '../data/papas-vokabeln-tag2.json';
 import papaTag3 from '../data/papas-vokabeln-tag3.json';
@@ -54,6 +57,9 @@ const BUILTIN: readonly WordSet[] = [
   fr2Tag1 as WordSet,
   fr2Tag2 as WordSet,
   fr2Tag3 as WordSet,
+  fr2Tag4 as WordSet,
+  fr2Tag5 as WordSet,
+  fr2Tag6 as WordSet,
   papaTag1 as WordSet,
   papaTag2 as WordSet,
   papaTag3 as WordSet,

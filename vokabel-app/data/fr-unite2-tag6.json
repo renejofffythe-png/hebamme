@@ -1,0 +1,170 @@
+{
+  "id": "fr-unite2-tag6",
+  "title": "Französisch Unité 2 Tag 6 — un club bis Pourquoi pas ?",
+  "source": "Unité 2 · S. 166 · Tag 6 von 6",
+  "lang": "fr-FR",
+  "langLabel": "Französisch",
+  "direction": "de-fr",
+  "words": [
+    {
+      "id": "un-club",
+      "de": "ein Klub; eine AG (in der Schule)",
+      "en": [
+        "un club"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃klœb",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "le club théâtre, le club escalade – die Theater-AG, die Kletter-AG",
+      "note": "! Club [klœb]: Die französische Aussprache ursprünglich englischer Wörter und Namen klingt oft anders als die richtige englische Aussprache.",
+      "page": 166
+    },
+    {
+      "id": "une-scene",
+      "de": "eine Szene; eine Bühne",
+      "en": [
+        "une scène"
+      ],
+      "accept": [],
+      "ipa": "ynsɛn",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "Nous jouons des scènes. – Wir spielen Szenen.",
+      "note": "englisch: scene",
+      "page": 166
+    },
+    {
+      "id": "preparer",
+      "de": "etw. vorbereiten",
+      "en": [
+        "préparer"
+      ],
+      "accept": [],
+      "ipa": "pʀepaʀe",
+      "pos": "verb",
+      "hint": "Verb",
+      "example": null,
+      "note": "préparer qc · englisch: to prepare",
+      "page": 166
+    },
+    {
+      "id": "une-piece",
+      "de": "ein (Theater-)Stück",
+      "en": [
+        "une pièce de théâtre"
+      ],
+      "accept": [
+        "une pièce"
+      ],
+      "ipa": "ynpjɛs",
+      "pos": "noun",
+      "hint": "Substantiv · 4 Wörter",
+      "example": "Nous préparons une pièce. – Wir bereiten ein Stück vor.",
+      "note": "englisch: a piece",
+      "page": 166
+    },
+    {
+      "id": "une-bd",
+      "de": "ein Comic (Abkürzung von une bande dessinée)",
+      "en": [
+        "une BD"
+      ],
+      "accept": [],
+      "ipa": "ynbede",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": null,
+      "note": "Abkürzungen bekommen im Plural kein -s: une BD (ein Comic), trois BD (drei Comics).",
+      "page": 166
+    },
+    {
+      "id": "qu-est-ce-que-tu-fais",
+      "de": "Was machst du?",
+      "en": [
+        "Qu'est-ce que tu fais ?"
+      ],
+      "accept": [],
+      "ipa": null,
+      "pos": "phrase",
+      "hint": "Wendung · 4 Wörter",
+      "example": "Et toi, Jules, qu'est-ce que tu fais ? – Und du, Jules, was machst du?",
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "desole",
+      "de": "es tut mir leid",
+      "en": [
+        "désolé",
+        "désolée"
+      ],
+      "accept": [
+        "je suis désolé",
+        "je suis désolée"
+      ],
+      "ipa": "dezole",
+      "pos": "adjective",
+      "hint": "Adjektiv",
+      "example": null,
+      "note": "(je suis) désolé / désolée — männlich / weiblich",
+      "page": 166
+    },
+    {
+      "id": "trop",
+      "de": "zu viel; zu sehr",
+      "en": [
+        "trop"
+      ],
+      "accept": [],
+      "ipa": "tʀo",
+      "pos": "adverb",
+      "hint": "Adverb",
+      "example": null,
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "trop-tard",
+      "de": "zu spät",
+      "en": [
+        "trop tard"
+      ],
+      "accept": [],
+      "ipa": "tʀotaʀ",
+      "pos": "phrase",
+      "hint": "Wendung · 2 Wörter",
+      "example": "Désolé mais tu arrives trop tard. – Tut mir leid, aber du kommst zu spät.",
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "que-fait",
+      "de": "Was macht …?",
+      "en": [
+        "Que fait …?"
+      ],
+      "accept": [],
+      "ipa": "kəfɛ",
+      "pos": "phrase",
+      "hint": "Wendung · 2 Wörter",
+      "example": "Que fait Jules alors ? – Was macht Jules nun?",
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "pourquoi-pas",
+      "de": "Warum nicht?",
+      "en": [
+        "Pourquoi pas ?"
+      ],
+      "accept": [],
+      "ipa": "puʀkwapa",
+      "pos": "phrase",
+      "hint": "Wendung · 2 Wörter",
+      "example": null,
+      "note": null,
+      "page": 166
+    }
+  ]
+}

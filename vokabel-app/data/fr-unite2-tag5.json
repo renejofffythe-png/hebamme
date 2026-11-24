@@ -1,0 +1,165 @@
+{
+  "id": "fr-unite2-tag5",
+  "title": "Französisch Unité 2 Tag 5 — une affiche bis un professeur",
+  "source": "Unité 2 · S. 165–166 · Tag 5 von 6",
+  "lang": "fr-FR",
+  "langLabel": "Französisch",
+  "direction": "de-fr",
+  "words": [
+    {
+      "id": "une-affiche",
+      "de": "ein Plakat; ein Poster",
+      "en": [
+        "une affiche"
+      ],
+      "accept": [],
+      "ipa": "ynafiʃ",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "Lola et Zoé regardent une affiche. – Lola und Zoé sehen ein Plakat an.",
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "un-stylo",
+      "de": "ein Füller; ein Kuli",
+      "en": [
+        "un stylo"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃stilo",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": null,
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "un-sac",
+      "de": "eine Tasche",
+      "en": [
+        "un sac"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃sak",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": null,
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "un-cahier",
+      "de": "ein Heft",
+      "en": [
+        "un cahier"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃kaje",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": null,
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "retrouver",
+      "de": "jdn. treffen; etw. wiederfinden",
+      "en": [
+        "retrouver"
+      ],
+      "accept": [],
+      "ipa": "ʀətʀuve",
+      "pos": "verb",
+      "hint": "Verb",
+      "example": "Jules retrouve Tom au collège. – Jules trifft Tom im Collège.",
+      "note": "retrouver qn/qc · → trouver (finden)",
+      "page": 166
+    },
+    {
+      "id": "autre",
+      "de": "anderer / andere / anderes",
+      "en": [
+        "autre"
+      ],
+      "accept": [],
+      "ipa": "otʀ",
+      "pos": "adjective",
+      "hint": "Adjektiv",
+      "example": "les autres élèves – die anderen Schüler",
+      "note": "autre ist männlich und weiblich gleich. · Achte auf die liaison: les autres [lezotʀ].",
+      "page": 166
+    },
+    {
+      "id": "une-idee",
+      "de": "eine Idee; ein Gedanke",
+      "en": [
+        "une idée"
+      ],
+      "accept": [],
+      "ipa": "ynide",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "C'est une idée super. – Das ist eine Superidee.",
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "comme",
+      "de": "wie; als",
+      "en": [
+        "comme"
+      ],
+      "accept": [],
+      "ipa": "kɔm",
+      "pos": "word",
+      "hint": "Vokabel",
+      "example": "Qu'est-ce qu'il y a, comme activités ? – Was gibt es an Aktivitäten?",
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "je-ne-sais-pas",
+      "de": "Ich weiß (es) nicht.",
+      "en": [
+        "Je ne sais pas."
+      ],
+      "accept": [],
+      "ipa": "ʒənəsɛpa",
+      "pos": "phrase",
+      "hint": "Wendung · 4 Wörter",
+      "example": null,
+      "note": null,
+      "page": 166
+    },
+    {
+      "id": "arriver",
+      "de": "(an)kommen",
+      "en": [
+        "arriver"
+      ],
+      "accept": [],
+      "ipa": "aʀive",
+      "pos": "verb",
+      "hint": "Verb",
+      "example": "Lola et Zoé arrivent. – Lola und Zoé kommen.",
+      "note": "englisch: to arrive",
+      "page": 166
+    },
+    {
+      "id": "un-professeur",
+      "de": "ein Lehrer / eine Lehrerin",
+      "en": [
+        "un professeur",
+        "une professeure"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃pʀɔfesœʀ; ynpʀɔfesœʀ",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "un professeur de sport / une professeure de sport – ein Sportlehrer / eine Sportlehrerin",
+      "note": "Kurzform (umgangssprachlich): un prof / une prof",
+      "page": 166
+    }
+  ]
+}

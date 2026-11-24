@@ -1,0 +1,165 @@
+{
+  "id": "fr-unite2-tag4",
+  "title": "Französisch Unité 2 Tag 4 — Qu'est-ce que …? bis une table",
+  "source": "Unité 2 · S. 165 · Tag 4 von 6",
+  "lang": "fr-FR",
+  "langLabel": "Französisch",
+  "direction": "de-fr",
+  "words": [
+    {
+      "id": "qu-est-ce-que",
+      "de": "Was …?",
+      "en": [
+        "Qu'est-ce que …?"
+      ],
+      "accept": [],
+      "ipa": "kɛskə",
+      "pos": "phrase",
+      "hint": "Wendung · 2 Wörter",
+      "example": "Qu'est-ce que tu cherches ? – Was suchst du?",
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "il-y-a",
+      "de": "es gibt; es ist; es sind",
+      "en": [
+        "il y a"
+      ],
+      "accept": [],
+      "ipa": "ilja",
+      "pos": "phrase",
+      "hint": "Wendung · 3 Wörter",
+      "example": null,
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "qu-est-ce-qu-il-y-a",
+      "de": "Was gibt es?",
+      "en": [
+        "Qu'est-ce qu'il y a ?"
+      ],
+      "accept": [],
+      "ipa": "kɛskilja",
+      "pos": "phrase",
+      "hint": "Wendung · 4 Wörter",
+      "example": null,
+      "note": "Wenn das folgende Wort mit einem Vokal beginnt, dann bleibt von que nur qu' übrig.",
+      "page": 165
+    },
+    {
+      "id": "un-college",
+      "de": "ein Collège",
+      "en": [
+        "un collège"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃kɔlɛʒ",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": null,
+      "note": "Das -g- wird vor Vokal als stimmhaftes -sch- ausgesprochen: [ʒ]. · ! Le collège: Nach der Grundschule (fünf Jahre) gehen alle französischen Kinder für vier Jahre aufs collège.",
+      "page": 165
+    },
+    {
+      "id": "au-college",
+      "de": "im Collège",
+      "en": [
+        "au collège"
+      ],
+      "accept": [],
+      "ipa": "okɔlɛʒ",
+      "pos": "phrase",
+      "hint": "Wendung · 2 Wörter",
+      "example": "Qu'est-ce qu'il y a au collège ? – Was gibt es im Collège?",
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "une-cour",
+      "de": "ein (Schul-)Hof",
+      "en": [
+        "une cour"
+      ],
+      "accept": [],
+      "ipa": "ynkuʀ",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "Au collège, il y a une cour. – Im Collège gibt es einen Hof.",
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "un-eleve",
+      "de": "ein Schüler / eine Schülerin",
+      "en": [
+        "un élève",
+        "une élève"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃nelɛv; ynelɛv",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "Les élèves jouent dans la cour. – Die Schüler spielen im Hof.",
+      "note": "Achte auf die liaison: les élèves [lezelɛv].",
+      "page": 165
+    },
+    {
+      "id": "un-ballon",
+      "de": "ein Ball",
+      "en": [
+        "un ballon"
+      ],
+      "accept": [],
+      "ipa": "ɛ̃balɔ̃",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "un ballon de foot – ein Fußball",
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "la-bas",
+      "de": "dort(hin); da drüben",
+      "en": [
+        "là-bas"
+      ],
+      "accept": [],
+      "ipa": "laba",
+      "pos": "adverb",
+      "hint": "Adverb",
+      "example": "Il y a des ballons là-bas. – Da drüben gibt es Bälle.",
+      "note": "≠ ici (hier)",
+      "page": 165
+    },
+    {
+      "id": "encore",
+      "de": "noch",
+      "en": [
+        "encore"
+      ],
+      "accept": [],
+      "ipa": "ɑ̃kɔʀ",
+      "pos": "adverb",
+      "hint": "Adverb",
+      "example": "Il y a encore des ballons. – Es gibt noch Bälle.",
+      "note": null,
+      "page": 165
+    },
+    {
+      "id": "une-table",
+      "de": "ein Tisch",
+      "en": [
+        "une table"
+      ],
+      "accept": [],
+      "ipa": "yntabl",
+      "pos": "noun",
+      "hint": "Substantiv · 2 Wörter",
+      "example": "une table de ping-pong – eine Tischtennisplatte",
+      "note": "englisch: table",
+      "page": 165
+    }
+  ]
+}

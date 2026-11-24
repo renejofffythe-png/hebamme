@@ -1,0 +1,51 @@
+{
+  "unit": "Unité 2 (Teil 2)",
+  "quelle": "Schulbuch Französisch, Unité 2, Atelier B1 und B2, Seiten 165–166",
+  "abschnitte": [
+    {
+      "seite": 165,
+      "titel": "Unité 2 – Atelier B1",
+      "vokabeln": [
+        { "en": "Qu'est-ce que …?", "lautschrift": "[kɛskə]", "de": "Was …?", "beispiel": "Qu'est-ce que tu cherches ? – Was suchst du?" },
+        { "en": "il y a", "lautschrift": "[ilja]", "de": "es gibt; es ist; es sind" },
+        { "en": "Qu'est-ce qu'il y a ?", "lautschrift": "[kɛskilja]", "de": "Was gibt es?", "hinweis": "Wenn das folgende Wort mit einem Vokal beginnt, dann bleibt von que nur qu' übrig." },
+        { "en": "un collège", "lautschrift": "[ɛ̃kɔlɛʒ]", "de": "ein Collège", "hinweis": "Das -g- wird vor Vokal als stimmhaftes -sch- ausgesprochen: [ʒ]. · ! Le collège: Nach der Grundschule (fünf Jahre) gehen alle französischen Kinder für vier Jahre aufs collège." },
+        { "en": "au collège", "lautschrift": "[okɔlɛʒ]", "de": "im Collège", "beispiel": "Qu'est-ce qu'il y a au collège ? – Was gibt es im Collège?" },
+        { "en": "une cour", "lautschrift": "[ynkuʀ]", "de": "ein (Schul-)Hof", "beispiel": "Au collège, il y a une cour. – Im Collège gibt es einen Hof." },
+        { "en": "un élève / une élève", "lautschrift": "[ɛ̃nelɛv], [ynelɛv]", "de": "ein Schüler / eine Schülerin", "beispiel": "Les élèves jouent dans la cour. – Die Schüler spielen im Hof.", "hinweis": "Achte auf die liaison: les élèves [lezelɛv]." },
+        { "en": "un ballon", "lautschrift": "[ɛ̃balɔ̃]", "de": "ein Ball", "beispiel": "un ballon de foot – ein Fußball" },
+        { "en": "là-bas", "lautschrift": "[laba]", "de": "dort(hin); da drüben", "beispiel": "Il y a des ballons là-bas. – Da drüben gibt es Bälle.", "hinweis": "≠ ici (hier)" },
+        { "en": "encore", "lautschrift": "[ɑ̃kɔʀ]", "de": "noch", "beispiel": "Il y a encore des ballons. – Es gibt noch Bälle." },
+        { "en": "une table", "lautschrift": "[yntabl]", "de": "ein Tisch", "beispiel": "une table de ping-pong – eine Tischtennisplatte", "hinweis": "englisch: table" },
+        { "en": "une affiche", "lautschrift": "[ynafiʃ]", "de": "ein Plakat; ein Poster", "beispiel": "Lola et Zoé regardent une affiche. – Lola und Zoé sehen ein Plakat an." },
+        { "en": "un stylo", "lautschrift": "[ɛ̃stilo]", "de": "ein Füller; ein Kuli" },
+        { "en": "un sac", "lautschrift": "[ɛ̃sak]", "de": "eine Tasche" },
+        { "en": "un cahier", "lautschrift": "[ɛ̃kaje]", "de": "ein Heft" }
+      ]
+    },
+    {
+      "seite": 166,
+      "titel": "Unité 2 – Atelier B2",
+      "vokabeln": [
+        { "en": "retrouver", "lautschrift": "[ʀətʀuve]", "de": "jdn. treffen; etw. wiederfinden", "beispiel": "Jules retrouve Tom au collège. – Jules trifft Tom im Collège.", "hinweis": "retrouver qn/qc · → trouver (finden)" },
+        { "en": "autre", "lautschrift": "[otʀ]", "de": "anderer / andere / anderes", "beispiel": "les autres élèves – die anderen Schüler", "hinweis": "autre ist männlich und weiblich gleich. · Achte auf die liaison: les autres [lezotʀ]." },
+        { "en": "une idée", "lautschrift": "[ynide]", "de": "eine Idee; ein Gedanke", "beispiel": "C'est une idée super. – Das ist eine Superidee." },
+        { "en": "comme", "lautschrift": "[kɔm]", "de": "wie; als", "beispiel": "Qu'est-ce qu'il y a, comme activités ? – Was gibt es an Aktivitäten?" },
+        { "en": "Je ne sais pas.", "lautschrift": "[ʒənəsɛpa]", "de": "Ich weiß (es) nicht." },
+        { "en": "arriver", "lautschrift": "[aʀive]", "de": "(an)kommen", "beispiel": "Lola et Zoé arrivent. – Lola und Zoé kommen.", "hinweis": "englisch: to arrive" },
+        { "en": "un professeur / une professeure", "lautschrift": "[ɛ̃pʀɔfesœʀ], [ynpʀɔfesœʀ]", "de": "ein Lehrer / eine Lehrerin", "beispiel": "un professeur de sport / une professeure de sport – ein Sportlehrer / eine Sportlehrerin", "hinweis": "Kurzform (umgangssprachlich): un prof / une prof" },
+        { "en": "un club", "lautschrift": "[ɛ̃klœb]", "de": "ein Klub; eine AG (in der Schule)", "beispiel": "le club théâtre, le club escalade – die Theater-AG, die Kletter-AG", "hinweis": "! Club [klœb]: Die französische Aussprache ursprünglich englischer Wörter und Namen klingt oft anders als die richtige englische Aussprache." },
+        { "en": "une scène", "lautschrift": "[ynsɛn]", "de": "eine Szene; eine Bühne", "beispiel": "Nous jouons des scènes. – Wir spielen Szenen.", "hinweis": "englisch: scene" },
+        { "en": "préparer", "lautschrift": "[pʀepaʀe]", "de": "etw. vorbereiten", "hinweis": "préparer qc · englisch: to prepare" },
+        { "en": "une pièce (de théâtre)", "lautschrift": "[ynpjɛs]", "de": "ein (Theater-)Stück", "beispiel": "Nous préparons une pièce. – Wir bereiten ein Stück vor.", "hinweis": "englisch: a piece" },
+        { "en": "une BD", "lautschrift": "[ynbede]", "de": "ein Comic (Abkürzung von une bande dessinée)", "hinweis": "Abkürzungen bekommen im Plural kein -s: une BD (ein Comic), trois BD (drei Comics)." },
+        { "en": "Qu'est-ce que tu fais ?", "de": "Was machst du?", "beispiel": "Et toi, Jules, qu'est-ce que tu fais ? – Und du, Jules, was machst du?" },
+        { "en": "(je suis) désolé / désolée", "lautschrift": "[dezole]", "de": "es tut mir leid" },
+        { "en": "trop", "lautschrift": "[tʀo]", "de": "zu viel; zu sehr" },
+        { "en": "trop tard", "lautschrift": "[tʀotaʀ]", "de": "zu spät", "beispiel": "Désolé mais tu arrives trop tard. – Tut mir leid, aber du kommst zu spät." },
+        { "en": "Que fait …?", "lautschrift": "[kəfɛ]", "de": "Was macht …?", "beispiel": "Que fait Jules alors ? – Was macht Jules nun?" },
+        { "en": "Pourquoi pas ?", "lautschrift": "[puʀkwapa]", "de": "Warum nicht?" }
+      ]
+    }
+  ]
+}
